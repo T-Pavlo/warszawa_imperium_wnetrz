@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Imperium Wnętrz · Remonty i wykończenia, Warszawa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#141210;--bg2:#1c1916;--ink:#f3eee6;--soft:#b3aa9e;--line:#2f2b27;--or:#e07f3e;--or2:#ec9156;--gold:#e8b56f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.05;letter-spacing:-.02em;margin:0}
+a{color:inherit}
+.w{max-width:1240px;margin:0 auto;padding:0 max(4.5vw,16px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:17px 26px;border-radius:8px;font-weight:600;text-decoration:none;font-size:16px;white-space:nowrap}
+.btn-o{background:var(--or);color:#fff}.btn-o:hover{background:var(--or2)}
+.btn-l{border:1px solid rgba(255,255,255,.45);color:#fff}.btn-l:hover{border-color:#fff}
+/* hero — follows the approved mockup */
+.hero{position:relative;min-height:min(100svh,940px);display:flex;flex-direction:column;color:#fff;overflow:hidden}
+.hero>img{z-index:0;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:55% 60%}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(20,18,16,.82) 0%,rgba(20,18,16,.62) 45%,rgba(20,18,16,.25) 75%,rgba(20,18,16,.15) 100%),linear-gradient(180deg,rgba(20,18,16,.35),rgba(20,18,16,0) 25%)}
+.hero>*:not(img){position:relative;z-index:2;width:100%}
+.top{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:28px}
+.logo{text-decoration:none;line-height:1.05}
+.logo b{display:block;font-family:Fraunces,serif;font-weight:600;font-size:clamp(22px,2.2vw,30px)}
+.logo span{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.7)}
+nav{display:flex;gap:clamp(20px,2.4vw,36px);font-size:16px}
+nav a{text-decoration:none;color:rgba(255,255,255,.9)}nav a:hover{color:#fff}
+.lang{border:1px solid rgba(255,255,255,.6);border-radius:999px;padding:10px 20px;font-size:15px;white-space:nowrap}
+.hero-in{flex:1;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:40px;align-items:center;padding-block:48px}
+.rating{color:var(--gold);font-size:15px;margin-bottom:18px}
+.hero h1{font-size:clamp(42px,4.2vw,80px)}
+.hero p{font-size:clamp(17px,1.5vw,20px);color:rgba(255,255,255,.82);max-width:34em;margin:22px 0 34px}
+.acts{display:flex;flex-wrap:wrap;gap:16px}
+.q{align-self:start;margin-top:30px;background:rgba(250,248,245,.96);color:#1c1916;border-radius:18px;padding:24px 28px}
+.q p{margin:0;font-family:Fraunces,serif;font-weight:500;font-size:clamp(17px,1.4vw,20px);line-height:1.35;color:#1c1916}
+.q small{display:block;margin-top:10px;color:#857c71;font-size:14px}
+.strip{background:rgba(20,18,16,.88);border-top:1px solid rgba(255,255,255,.06)}
+.strip .w{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.strip a{display:block;padding:22px 24px 26px 0;text-decoration:none}
+.strip a+a{border-left:1px solid rgba(255,255,255,.1);padding-left:24px}
+.strip i{display:block;font-style:normal;color:var(--gold);font-size:14px;font-weight:700;letter-spacing:.08em}
+.strip span{font-size:clamp(16px,1.5vw,20px)}
+/* below the fold */
+section.s{padding:clamp(72px,9vw,120px) 0}
+.head{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px;align-items:end;margin-bottom:44px}
+.head h2{font-size:clamp(34px,4vw,54px)}
+.head p{color:var(--soft);margin:0;max-width:34em}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line)}
+.fact{padding:26px 22px 26px 0;border-bottom:1px solid var(--line)}
+.fact+.fact{padding-left:22px;border-left:1px solid var(--line)}
+.fact b{display:block;font-family:Fraunces,serif;font-weight:600;font-size:21px;margin-bottom:6px}
+.fact span{color:var(--soft);font-size:15px}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.svc div{background:var(--bg);padding:28px}
+.svc i{font-style:normal;color:var(--gold);font-weight:700;font-size:13px;letter-spacing:.08em}
+.svc h3{font-size:24px;margin:6px 0 8px}
+.svc p{color:var(--soft);margin:0;font-size:15px}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.gal figure{margin:0}
+.gal img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:12px;display:block}
+.gal figcaption{color:var(--soft);font-size:14px;padding-top:10px}
+.stages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.stages img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:12px;display:block}
+.stages b{display:block;font-family:Fraunces,serif;font-weight:600;font-size:22px;margin-top:14px}
+.stages span{color:var(--soft);font-size:15px}
+.stages i{font-style:normal;color:var(--gold);font-weight:700;font-size:13px;letter-spacing:.08em;display:block;margin-top:14px}
+.revs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.rev{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:28px;display:flex;flex-direction:column}
+.rev i{color:var(--gold);font-style:normal;letter-spacing:2px}
+.rev blockquote{margin:14px 0 20px;font-family:Fraunces,serif;font-weight:500;font-size:20px;line-height:1.35}
+.rev small{margin-top:auto;color:var(--soft);font-size:14px}
+.cta{background:var(--bg2);border-top:1px solid var(--line)}
+.cta .w{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px;align-items:center}
+.cta h2{font-size:clamp(36px,4.6vw,60px)}
+.cta p{color:var(--soft);margin:16px 0 0}
+.cta .box{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.cta .tel{font-family:Fraunces,serif;font-weight:600;font-size:44px;text-decoration:none;color:var(--gold)}
+footer{padding:26px 0 34px;color:var(--soft);font-size:13px}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+@media(max-width:980px){nav{display:none}.hero-in{grid-template-columns:minmax(0,1fr)}.q{margin-top:0;max-width:440px}.head,.cta .w{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.fact:nth-child(3){padding-left:0;border-left:0}.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.hero>img{object-position:62% 60%}.hero::before{background:linear-gradient(180deg,rgba(20,18,16,.55),rgba(20,18,16,.75) 50%,rgba(20,18,16,.9))}.acts .btn{flex:1 1 100%}.strip .w{grid-template-columns:minmax(0,1fr)}.strip a,.strip a+a{border-left:0;padding:14px 0;border-top:1px solid rgba(255,255,255,.08)}.svc,.stages,.revs{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:minmax(0,1fr)}.fact,.fact+.fact{padding-left:0;border-left:0}.lang{padding:8px 14px;font-size:13px}}
+</style>
+</head>
+<body>
+<div style="background:#e07f3e;color:#fff;text-align:center;font-size:13px;padding:8px 16px;line-height:1.4">Szkic koncepcyjny przygotowany dla Imperium Wnętrz. To nie jest oficjalna strona firmy.</div>
+<section class="hero" id="top">
+<img src="img/hero.webp" alt="Salon ze sztukaterią i panelami ściennymi po wykończeniu" width="2000" height="1500">
+<div class="w top">
+<a class="logo" href="#top"><b>Imperium Wnętrz</b><span>Vladyslav Habov</span></a>
+<nav><a href="#uslugi">Usługi</a><a href="#realizacje">Realizacje</a><a href="#opinie">Opinie</a><a href="#kontakt">Kontakt</a></nav>
+<span class="lang">PL · EN · UA</span>
+</div>
+<div class="w hero-in">
+<div>
+<div class="rating">★★★★★ 5,0 · 21 opinii Google · Białołęka</div>
+<h1>Wykończenia z umową, terminem i detalami</h1>
+<p>Łazienki od stanu deweloperskiego, sztukateria, sufity, elektryka i hydraulika. Po wycenie dostajesz umowę.</p>
+<div class="acts"><a class="btn btn-o" href="tel:+48570590342">Zadzwoń: 570 590 342</a><a class="btn btn-l" href="#realizacje">Zobacz realizacje →</a></div>
+</div>
+<div class="q"><p>„Po wycenie prac, dostaje się umowę, która zabezpiecza obie strony.”</p><small>Opinia klienta z Google</small></div>
+</div>
+<div class="strip"><div class="w"><a href="#uslugi"><i>01</i><span>Łazienki pod klucz</span></a><a href="#uslugi"><i>02</i><span>Sztukateria i sufity</span></a><a href="#uslugi"><i>03</i><span>Instalacje</span></a></div></div>
+</section>
+
+<section class="s" style="padding-bottom:0"><div class="w">
+<div class="facts">
+<div class="fact"><b>Umowa po wycenie</b><span>Zakres, cena i terminy na piśmie</span></div>
+<div class="fact"><b>Terminy etapów</b><span>Każdy etap ma swoją datę oddania</span></div>
+<div class="fact"><b>Rozliczenie co tydzień</b><span>Szczegółowe zestawienie do wglądu</span></div>
+<div class="fact"><b>Porządek na budowie</b><span>Czysto po każdym dniu pracy</span></div>
+</div>
+</div></section>
+
+<section class="s" id="uslugi"><div class="w">
+<div class="head"><h2>Jedna ekipa od stanu deweloperskiego do klucza</h2><p>Nie musisz szukać osobno elektryka, hydraulika i glazurnika. Wszystko prowadzi jedna osoba, z jednym harmonogramem.</p></div>
+<div class="svc">
+<div><i>01</i><h3>Łazienki pod klucz</h3><p>Płytki i wielki format, hydraulika, wanny wolnostojące, prysznice, lustra z podświetleniem.</p></div>
+<div><i>02</i><h3>Sztukateria i sufity</h3><p>Panele ścienne, narożniki dekoracyjne, sufity podwieszane ze szczelinami LED.</p></div>
+<div><i>03</i><h3>Instalacje</h3><p>Elektryka i hydraulika: przeróbki, gniazdka, oświetlenie, podłączenia.</p></div>
+<div><i>04</i><h3>Gładzie i malowanie</h3><p>Szpachlowanie, gładzie i malowanie całych mieszkań.</p></div>
+<div><i>05</i><h3>Podłogi i płytki</h3><p>Wylewki samopoziomujące, płytki, deska klejona, listwy.</p></div>
+<div><i>06</i><h3>Zabudowy GK</h3><p>Ścianki, wnęki, zabudowy wanien, kominki i półki.</p></div>
+</div>
+</div></section>
+
+<section class="s" id="realizacje" style="padding-top:0"><div class="w">
+<div class="head"><h2>Realizacje</h2><p>Mieszkanie projektantki wnętrz: sztukateria, ukryte drzwi, łazienka z marmurem i podświetleniem.</p></div>
+<div class="gal">
+<figure><img src="img/g2.webp" alt="Ściana RTV ze sztukaterią" loading="lazy"><figcaption>Ściana RTV ze sztukaterią</figcaption></figure>
+<figure><img src="img/g5.webp" alt="Drzwi ukryte w panelach ściennych" loading="lazy"><figcaption>Drzwi ukryte w panelach</figcaption></figure>
+<figure><img src="img/g6.webp" alt="Łazienka z płytami w marmurze" loading="lazy"><figcaption>Łazienka, wielki format</figcaption></figure>
+<figure><img src="img/g7.webp" alt="Łazienka z podświetleniem LED" loading="lazy"><figcaption>Podświetlenie i zabudowa</figcaption></figure>
+</div>
+</div></section>
+
+<section class="s" style="padding-top:0"><div class="w">
+<div class="head"><h2>Od stelaża do gotowej ściany</h2><p>Jedna z ostatnich realizacji krok po kroku: sufit podwieszany pod LED i zabudowa z kominkiem.</p></div>
+<div class="stages">
+<div><img src="img/i3.webp" alt="Stelaż sufitu podwieszanego" loading="lazy"><i>ETAP 1</i><b>Stelaż</b><span>Konstrukcja z profili, wypoziomowana pod całe pomieszczenie.</span></div>
+<div><img src="img/i9.webp" alt="Sufit z płyt GK ze szczeliną LED" loading="lazy"><i>ETAP 2</i><b>Płyty i szczeliny LED</b><span>Płyty GK, szpachlowanie spoin, linie pod oświetlenie.</span></div>
+<div><img src="img/i12.webp" alt="Zabudowa ściany z kominkiem i półkami" loading="lazy"><i>ETAP 3</i><b>Zabudowa z kominkiem</b><span>Ściana z półkami gotowa do malowania.</span></div>
+</div>
+</div></section>
+
+<section class="s" id="opinie" style="padding-top:0"><div class="w">
+<div class="head"><h2>21 opinii. Wszystkie na 5 gwiazdek.</h2><p>Fragmenty prawdziwych opinii z Google.</p></div>
+<div class="revs">
+<div class="rev"><i>★★★★★</i><blockquote>„Terminy oddania poszczególnych etapów remontu są dotrzymywane i nigdy nie było opóźnienia.”</blockquote><small>Klient z Google · dwie łazienki, gładzie, elektryka</small></div>
+<div class="rev"><i>★★★★★</i><blockquote>„Jako projektantka wnętrz bardzo cenię sobie taką współpracę, opartą na dobrej komunikacji i profesjonalnym podejściu.”</blockquote><small>Klientka z Google · sztukateria, panele, wielki format</small></div>
+<div class="rev"><i>★★★★★</i><blockquote>„To był mój pierwszy większy remont w życiu i nie mogłam trafić lepiej!”</blockquote><small>Klientka z Google · łazienka od stanu deweloperskiego</small></div>
+</div>
+</div></section>
+
+<section class="s cta" id="kontakt"><div class="w">
+<div><h2>Bezpłatna wycena remontu</h2><p>Zadzwoń albo napisz SMS lub WhatsApp. Umówimy oględziny i przygotujemy wycenę z harmonogramem. Warszawa, Białołęka i okolice.</p></div>
+<div class="box"><a class="tel" href="tel:+48570590342">570 590 342</a><a class="btn btn-o" href="https://wa.me/48570590342">Napisz na WhatsApp</a></div>
+</div></section>
+
+<footer><div class="w"><span>© Imperium Wnętrz · Vladyslav Habov</span><span>Szkic koncepcyjny · nie jest oficjalną stroną firmy</span></div></footer>
+</body>
+</html>
